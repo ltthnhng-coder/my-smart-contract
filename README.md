@@ -1,5 +1,7 @@
 # Báo Cáo / Tài Liệu: Smart Contract Quản Lý Chứng Chỉ (Certificate Contract)
 
+<img width="1900" height="865" alt="image" src="https://github.com/user-attachments/assets/99c75648-3133-4f59-9347-58f06102ec57" />
+
 Đây là tài liệu mô tả chi tiết cho Smart Contract quản lý chứng chỉ được viết bằng ngôn ngữ Rust, sử dụng **Soroban SDK** (dành cho mạng lưới Stellar). Contract này cho phép một tổ chức giáo dục (Admin) thực hiện việc cấp phát chứng chỉ số cho sinh viên, đảm bảo tính minh bạch và không thể giả mạo bằng cách lưu trữ dữ liệu trên blockchain kết hợp với IPFS.
 
 ---
